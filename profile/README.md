@@ -2,13 +2,9 @@
 
 ## 👋 Welcome
 
-Welcome to the official GitHub organization of Beckhoff Automation Türkiye.
-
 This platform is providing practical examples, reusable software components, and engineering resources based on TwinCAT and PC-based control technology.
 
 ## 💡 Repositories
-
-The repositories in this organization are developed and maintained by the local application and technical engineering teams of Beckhoff Türkiye.
 
 Here, you will find practical examples and application concepts designed to accelerate development and inspire new solutions.
 
