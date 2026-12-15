@@ -1,4 +1,5 @@
-# 🇹🇷 Beckhoff Automation Türkiye
+# 💻 BATR Dev Community
+*Beckhoff Automation Türkiye | Developer Community*
 
 ## 👋 Welcome
 
